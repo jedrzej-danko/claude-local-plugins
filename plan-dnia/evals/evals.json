@@ -1,0 +1,46 @@
+{
+  "skill_name": "plan-dnia",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "zaplanuj mi dzisiaj dzień",
+      "expected_output": "Ramowy plan dnia zapisany jako notatka w Dziennik/2026-03-14.md i wyświetlony w rozmowie. Plan podzielony na sekcje Praca i Poza pracą, zadania pogrupowane według projektów, uwzględnione zadania z Todoist (dziś + zaległe) oraz plany z notatek dziennych z ostatnich 7 dni.",
+      "files": [],
+      "assertions": [
+        "Plan zawiera sekcję 'Praca' (lub 💼)",
+        "Plan zawiera sekcję 'Poza pracą' (lub 🏠)",
+        "Zadania są w formacie checkboxa: - [ ]",
+        "Cała treść planu jest po polsku",
+        "Plik zawiera frontmatter YAML z polem tydzień",
+        "Plan uwzględnia zadania z Todoist (today/overdue)",
+        "Plan uwzględnia informacje z notatek dziennych z ostatnich 7 dni"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "co mam dziś do zrobienia?",
+      "expected_output": "Plan dnia z zadaniami z Todoist i notatek, zapisany do pliku dziennego. Odpowiedź w języku polskim.",
+      "files": [],
+      "assertions": [
+        "Plan zawiera sekcję 'Praca' (lub 💼)",
+        "Plan zawiera sekcję 'Poza pracą' (lub 🏠)",
+        "Zadania są w formacie checkboxa: - [ ]",
+        "Cała treść planu jest po polsku",
+        "Plan uwzględnia zadania z Todoist"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "przygotuj plan na dziś z uwzględnieniem zaległych zadań",
+      "expected_output": "Plan dnia z wyraźnie wyodrębnionymi zaległymi zadaniami z Todoist, w podziale na pracę i poza pracą.",
+      "files": [],
+      "assertions": [
+        "Plan zawiera sekcję 'Praca' (lub 💼)",
+        "Plan zawiera sekcję 'Poza pracą' (lub 🏠)",
+        "Zadania są w formacie checkboxa: - [ ]",
+        "Plan zawiera zadania zaległe z Todoist (overdue)",
+        "Brak widocznych duplikatów tego samego zadania"
+      ]
+    }
+  ]
+}

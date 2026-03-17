@@ -1,0 +1,7 @@
+{
+  "name": "plan-dnia",
+  "description": "Przygotowuje ramowy plan dnia na podstawie zadań z Todoist, notatek dziennych i podsumowania tygodniowego",
+  "author": {
+    "name": "Jedrzej"
+  }
+}
